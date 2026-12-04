@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/avdynko/khai/issues"
   },
-  "homepage": "https://github.com/avdynko/khai#readme"
+  "homepage": "https://github.com/avdynko/khai#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
